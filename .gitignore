@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+**/build/
+*.wav
+*.mp3
+*.log
+qa_keyframes.jpg
+.DS_Store
+Thumbs.db

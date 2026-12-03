@@ -1,0 +1,45 @@
+{
+  "name": "4-7-8 Sleep Breath",
+  "title": "4 · 7 · 8 Sleep Breath",
+  "subtitle": "4s breathe in · 7s hold · 8s release slowly",
+  "theme": "midnight_starry",
+  "layout": "scrolling_terrain",
+  "show_counter": true,
+  "lung_dashes": [0.33, 0.67],
+  "watermark": "",
+  "target_rms_db": -19.0,
+  "star_seed": 108,
+  "audio_seed": 432,
+  "phases": [
+    {
+      "type": "inhale",
+      "curve": "sine",
+      "duration": 4.0,
+      "start_level": 0.0,
+      "end_level": 1.0,
+      "track_label": "breathe in",
+      "prompt": "Breathe in",
+      "subprompt": "slow, quiet breath in through the nose"
+    },
+    {
+      "type": "hold",
+      "curve": "hold",
+      "duration": 7.0,
+      "start_level": 1.0,
+      "end_level": 1.0,
+      "track_label": "hold gently",
+      "prompt": "Hold gently",
+      "subprompt": "soften your shoulders and jaw"
+    },
+    {
+      "type": "exhale",
+      "curve": "linear_soft",
+      "duration": 8.0,
+      "start_level": 1.0,
+      "end_level": 0.0,
+      "track_label": "release slowly",
+      "prompt": "Release slowly",
+      "subprompt": "one long, unhurried breath out"
+    }
+  ]
+}

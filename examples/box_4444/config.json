@@ -1,0 +1,53 @@
+{
+  "name": "Box Breathing 4-4-4-4",
+  "title": "Can you hold for 4?",
+  "subtitle": "4 in · 4 hold · 4 out · 4 hold",
+  "theme": "warm_sage",
+  "layout": "scrolling_terrain",
+  "show_counter": true,
+  "lung_dashes": [0.5],
+  "watermark": "",
+  "target_rms_db": -19.0,
+  "phases": [
+    {
+      "type": "inhale",
+      "curve": "sine",
+      "duration": 4.0,
+      "start_level": 0.0,
+      "end_level": 1.0,
+      "track_label": "in · 4",
+      "prompt": "Breathe in",
+      "subprompt": "steady breath in through the nose"
+    },
+    {
+      "type": "hold",
+      "curve": "hold",
+      "duration": 4.0,
+      "start_level": 1.0,
+      "end_level": 1.0,
+      "track_label": "hold · 4",
+      "prompt": "Hold",
+      "subprompt": "rest calmly at the top"
+    },
+    {
+      "type": "exhale",
+      "curve": "sine",
+      "duration": 4.0,
+      "start_level": 1.0,
+      "end_level": 0.0,
+      "track_label": "out · 4",
+      "prompt": "Breathe out",
+      "subprompt": "empty smoothly and completely"
+    },
+    {
+      "type": "hold",
+      "curve": "hold",
+      "duration": 4.0,
+      "start_level": 0.0,
+      "end_level": 0.0,
+      "track_label": "hold · 4",
+      "prompt": "Hold empty",
+      "subprompt": "stillness before the next wave"
+    }
+  ]
+}
